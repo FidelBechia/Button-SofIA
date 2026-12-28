@@ -1,0 +1,92 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&family=Doppio+One&family=Fraunces:ital,opsz,wght@0,9..144,100..900;1,9..144,100..900&family=Iceland&display=swap');
+
+@media (max-width: 720px) {
+    * {
+        box-sizing: border-box;
+        -webkit-tap-highlight-color: transparent;
+        -webkit-touch-callout: none;
+    }
+
+    html, body {
+        width: 100%;
+        max-width: 100vw;
+        overflow-x: hidden;
+        margin: 0;
+        padding: 0;
+    }
+
+    body {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        min-height: 100vh;
+        background-image: linear-gradient(197deg, #00f9ff 0%, #333839 90%);
+        font-family: Iceland;
+    }
+
+    #seccion-h1 {
+        display: flex;
+        justify-content: center;
+        width: 100%;
+    }
+
+    h1 {
+        display: flex;
+        font-size: clamp(48px, 19vw, 96px);
+        text-align: center;
+    }
+
+    button {
+        width: min(300px, 75vw);
+        height: min(300px, 75vw);
+        border-radius: 50%;
+        cursor: pointer;
+        padding: 0;
+        border: none;
+        background-color: transparent;
+        overflow: hidden; /* Recorta la imagen para que no se salga del círculo */
+        box-shadow: 0 20px 0 #555555;
+    }
+
+    button:active {
+        transform: translateY(20px);
+        box-shadow: none;
+    }
+
+    button:focus {
+        outline: none;
+    }
+
+    .boton-imagen img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover; /* Llena el círculo sin deformar la foto */
+        object-position: 50% 100%;
+    }
+    
+    #mensaje-boton {
+        color: wheat;
+        display: flex;
+        justify-content: center;
+        text-align: center;
+        pointer-events: none;
+        width: 100%;
+        padding: 0 16px;
+        margin-top: 32px;
+        position: relative;
+    }
+
+    #mensaje-llamando, #mensaje-final {
+        color: wheat;
+        font-size: clamp(32px, 16vw, 60px);
+        opacity: 0;
+        transition: opacity 1s ease; /* Tarda 1 segundo en aparecer o desvanecerse */
+        pointer-events: none;
+        margin: 10px 0;
+        position: absolute;
+    }
+
+    #mensaje-llamando.visible, #mensaje-final.visible {
+        opacity: 1;
+    }
+}
