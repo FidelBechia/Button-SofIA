@@ -77,7 +77,6 @@
     }
 
     #mensaje-llamando, #mensaje-final {
-        color: wheat;
         font-size: clamp(32px, 16vw, 60px);
         opacity: 0;
         transition: opacity 1s ease; /* Tarda 1 segundo en aparecer o desvanecerse */
